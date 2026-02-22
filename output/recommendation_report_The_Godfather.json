@@ -1,0 +1,127 @@
+{
+  "movie": "The GodFather",
+  "timestamp": "2026-02-22T19:17:44.286959",
+  "n_recommendations": 12,
+  "model_config": {
+    "k": 10,
+    "metric": "cosine",
+    "tfidf_included": true
+  },
+  "metrics": {
+    "mean_similarity": 0.9331958065032526,
+    "median_similarity": 0.9307167670232976,
+    "min_similarity": 0.9264412071100747,
+    "max_similarity": 0.9495131399070665,
+    "std_similarity": 0.008009888799928533
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "title": "Joker",
+      "distance": 0.05317131271914244,
+      "similarity_score": 0.9495131399070665,
+      "year": 2019,
+      "rating": 7.9,
+      "popularity": 1.1
+    },
+    {
+      "rank": 2,
+      "title": "The Godfather Part II",
+      "distance": 0.05554546393389004,
+      "similarity_score": 0.9473774784395561,
+      "year": 1974,
+      "rating": 9.5,
+      "popularity": 1.2
+    },
+    {
+      "rank": 3,
+      "title": "Pulp Fiction",
+      "distance": 0.06702426311597809,
+      "similarity_score": 0.9371858115763455,
+      "year": 1994,
+      "rating": 9.2,
+      "popularity": 1.4
+    },
+    {
+      "rank": 4,
+      "title": "Parasite",
+      "distance": 0.06765741235471179,
+      "similarity_score": 0.9366300354666262,
+      "year": 2019,
+      "rating": 9.2,
+      "popularity": 1.4
+    },
+    {
+      "rank": 5,
+      "title": "The Shawshank Redemption",
+      "distance": 0.07369665536848546,
+      "similarity_score": 0.9313617538063456,
+      "year": 1994,
+      "rating": 10.0,
+      "popularity": 2.1
+    },
+    {
+      "rank": 6,
+      "title": "Spirited Away",
+      "distance": 0.07386171859973378,
+      "similarity_score": 0.9312185942375838,
+      "year": 2001,
+      "rating": 9.2,
+      "popularity": 1.3
+    },
+    {
+      "rank": 7,
+      "title": "The Usual Suspects",
+      "distance": 0.07502036056883443,
+      "similarity_score": 0.9302149398090114,
+      "year": 1995,
+      "rating": 8.1,
+      "popularity": 0.8
+    },
+    {
+      "rank": 8,
+      "title": "Coco",
+      "distance": 0.07816297763729019,
+      "similarity_score": 0.927503559982575,
+      "year": 2017,
+      "rating": 8.2,
+      "popularity": 1.4
+    },
+    {
+      "rank": 9,
+      "title": "Spider-Man: Into the Spider-Verse",
+      "distance": 0.07851081821043804,
+      "similarity_score": 0.9272044221673081,
+      "year": 2018,
+      "rating": 8.9,
+      "popularity": 1.3
+    },
+    {
+      "rank": 10,
+      "title": "Life Is Beautiful",
+      "distance": 0.07881978344284479,
+      "similarity_score": 0.9269388783441599,
+      "year": 1997,
+      "rating": 9.0,
+      "popularity": 0.6
+    },
+    {
+      "rank": 11,
+      "title": "The Dark Knight",
+      "distance": 0.07902817783832938,
+      "similarity_score": 0.9267598571923761,
+      "year": 2008,
+      "rating": 9.3,
+      "popularity": 1.8
+    },
+    {
+      "rank": 12,
+      "title": "GoodFellas",
+      "distance": 0.07939931031282976,
+      "similarity_score": 0.9264412071100747,
+      "year": 1990,
+      "rating": 9.1,
+      "popularity": 1.0
+    }
+  ]
+}
